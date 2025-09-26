@@ -1,0 +1,8 @@
+com\model\Categories.class
+com\expense\model\Category.class
+com\expense\model\Expense.class
+com\model\Expense.class
+com\expense\util\DatabaseConnection.class
+com\expense\Main.class
+com\expense\dao\ExpenseAppDAO.class
+com\expense\gui\ExpenseAppGui.class
